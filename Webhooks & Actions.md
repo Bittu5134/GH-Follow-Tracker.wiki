@@ -11,8 +11,6 @@ Any and all webhooks are accepted. If your URL does not match one of the built-i
 
 Dashboard url: https://follow.lazybittu.workers.dev/dashboard
 
----
-
 ### Raw Webhook Payload
 This is the standard format sent to custom endpoints:
 
@@ -27,8 +25,6 @@ This is the standard format sent to custom endpoints:
 * `id`: The unique GitHub ID of the user.
 * `gained`: A boolean value (`true` for a new follower, `false` for an unfollow).
 
----
-
 ### Built-in Support
 The system automatically detects and formats the payload for the following platforms based on the URL provided:
 
@@ -42,8 +38,6 @@ The system automatically detects and formats the payload for the following platf
 
 > [!NOTE]
 > For **GitHub Dispatch**, your OAuth token is automatically handled by the system. You only need to provide the correct repository dispatch URL.
-
----
 
 ### GitHub Actions Integration
 If you use the GitHub Dispatch webhook, you can trigger specific workflows in your repository. Use the following example to get started:

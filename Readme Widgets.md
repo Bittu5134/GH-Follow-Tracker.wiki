@@ -15,8 +15,6 @@ The **Readme Widget** feature allows you to showcase your GitHub follower count 
 > [!TIP]
 > Use the **[Web Editor](https://follow.lazybittu.workers.dev/editor)** to visually adjust and customize your widget quickly. The later part of this page contains steps for if you want to do it manually.
 
----
-
 ## Quickstart
 To use the default style, simply embed this URL in your markdown:
 
@@ -27,8 +25,6 @@ To use the default style, simply embed this URL in your markdown:
 While the one-liner works great, we **highly recommend using the [Web Editor](https://follow.lazybittu.workers.dev/editor)** to fine-tune your widget with custom presets, themes, and geometry settings.
 
 [![Follow Tracker](https://follow.lazybittu.workers.dev/user/Bittu5134.svg)](https://follow.lazybittu.workers.dev/user/Bittu5134)
-
----
 
 ## Theme Presets
 
@@ -66,8 +62,6 @@ or alternatively you can use the transparent theme that easily blends into all k
 ```
 [![Follow History](https://follow.lazybittu.workers.dev/user/Bittu5134.svg?theme=transparent)](https://follow.lazybittu.workers.dev/user/Bittu5134)
 
----
-
 ## Shape Presets
 
 Quickly change the layout of your widget using the `?preset=` parameter. 
@@ -89,7 +83,6 @@ If presets don't fit, you can manually define your own shape using parameters li
 
 > [!TIP]
 > Use the **[Web Editor](https://follow.lazybittu.workers.dev/editor)** to visually adjust these sliders and see the results instantly.
-
 
 ## Default Parameters
 
