@@ -1,5 +1,3 @@
-# JSON API
-
 All historical data collected by this project is stored in the [`meta`](https://github.com/Bittu5134/GH-Follow-Tracker/tree/meta) branch of this repository. Since the data is stored as flat JSON files, you can use them as a free, persistent API to power your own applications, scripts, or custom dashboards.
 
 ## Endpoints
