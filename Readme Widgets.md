@@ -15,7 +15,9 @@ The **Readme Widget** feature allows you to showcase your GitHub follower count 
 > [!TIP]
 > Use the **[Web Editor](https://follow.lazybittu.workers.dev/editor)** to visually adjust and customize your widget quickly. The later part of this page contains steps for if you want to do it manually.
 
-## Quick Start
+---
+
+## Quickstart
 To use the default style, simply embed this URL in your markdown:
 
 ```md
@@ -26,8 +28,9 @@ While the one-liner works great, we **highly recommend using the [Web Editor](ht
 
 [![Follow Tracker](https://follow.lazybittu.workers.dev/user/Bittu5134.svg)](https://follow.lazybittu.workers.dev/user/Bittu5134)
 
-## Theme Presets
+---
 
+## Theme Presets
 
 You can change themes by adding the `?theme=` parameters.  
 All the themes can be seen here: [Themes Demo](https://follow.lazybittu.workers.dev/themes)
@@ -63,6 +66,7 @@ or alternatively you can use the transparent theme that easily blends into all k
 ```
 [![Follow History](https://follow.lazybittu.workers.dev/user/Bittu5134.svg?theme=transparent)](https://follow.lazybittu.workers.dev/user/Bittu5134)
 
+---
 
 ## Shape Presets
 
@@ -108,12 +112,12 @@ export const DEFAULT_STATE = {
 	border: true,
 	subtitleText: 'FOLLOWERS',
   // col_ properties define colorr and they override the theme preset, meaning you can set a theme and then override a specefic color in that theme
-  col_title: 'ff652f',
-  col_line: 'ff652f',
-  col_area: 'FFE400',
-  col_sub: 'ffffff',
-  col_bg: '09131B',
-  col_border: 'ffffff',
+    col_title: 'ff652f',
+    col_line: 'ff652f',
+    col_area: 'FFE400',
+    col_sub: 'ffffff',
+    col_bg: '09131B',
+    col_border: 'ffffff',
 	textSize: 70,
 	textPosX: 20,
 	textPosY: 45,

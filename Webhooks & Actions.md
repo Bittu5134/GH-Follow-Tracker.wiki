@@ -11,6 +11,8 @@ Any and all webhooks are accepted. If your URL does not match one of the built-i
 
 Dashboard url: https://follow.lazybittu.workers.dev/dashboard
 
+---
+
 ### Raw Webhook Payload
 This is the standard format sent to custom endpoints:
 
