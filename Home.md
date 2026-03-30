@@ -1,3 +1,3 @@
-- [Readme Widgets](./Readme%20Widgets.md)
-- [Webhooks & Actions](./Webhooks%20&%20Actions.md)
-- [REST API](./REST%20API.md)
+- [Readme Widgets](Readme-Widgets)
+- [Webhooks & Actions](Webhooks-&-Actions)
+- [REST API](REST-API)
