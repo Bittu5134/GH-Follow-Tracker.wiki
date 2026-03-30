@@ -10,7 +10,7 @@
 The **Readme Widget** feature allows you to showcase your GitHub follower count and historical growth trends as a beautifully rendered, SVG image directly on your profile.
 
 > [!IMPORTANT]
-> **Requirement:** You must [Star this Repository](https://github.com/Bittu5134/GH-Follow-Tracker) to opt into the tracking system. Historical data collection begins the moment you star the repo.
+> **Requirement:** You must [Star this Repository](https://github.com/Bittu5134/GH-Follow-Tracker) to opt into the tracking system. Historical data collection can take upto an hour after you star the repo.
 
 > [!TIP]
 > Use the **[Web Editor](https://follow.lazybittu.workers.dev/editor)** to visually adjust and customize your widget quickly. The later part of this page contains steps for if you want to do it manually.
@@ -38,12 +38,23 @@ All the themes can be seen here: [Themes Demo](https://follow.lazybittu.workers.
 ___
 GitHub allows you to specify different images for light and dark mode users. You can use the `#gh-light-mode-only` and `#gh-dark-mode-only` fragment identifiers to make your widget adapt to the viewer's theme.
 
-```md
-[![Follow History](https://follow.lazybittu.workers.dev/user/Bittu5134.svg?theme=dark#gh-dark-mode-only)](https://follow.lazybittu.workers.dev/user/Bittu5134)
-[![Follow History](https://follow.lazybittu.workers.dev/user/Bittu5134.svg?theme=light#gh-light-mode-only)](https://follow.lazybittu.workers.dev/user/Bittu5134)
+```html
+<a href="https://follow.lazybittu.workers.dev/user/Bittu5134">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://follow.lazybittu.workers.dev/user/Bittu5134.svg?theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://follow.lazybittu.workers.dev/user/Bittu5134.svg?theme=light">
+    <img alt="Follow History" src="https://follow.lazybittu.workers.dev/user/Bittu5134.svg?theme=light">
+  </picture>
+</a>
 ```
-[![Follow History](https://follow.lazybittu.workers.dev/user/Bittu5134.svg?theme=dark#gh-dark-mode-only)](https://follow.lazybittu.workers.dev/user/Bittu5134)
-[![Follow History](https://follow.lazybittu.workers.dev/user/Bittu5134.svg?theme=light#gh-light-mode-only)](https://follow.lazybittu.workers.dev/user/Bittu5134)
+<a href="https://follow.lazybittu.workers.dev/user/Bittu5134">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://follow.lazybittu.workers.dev/user/Bittu5134.svg?theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://follow.lazybittu.workers.dev/user/Bittu5134.svg?theme=light">
+    <img alt="Follow History" src="https://follow.lazybittu.workers.dev/user/Bittu5134.svg?theme=light">
+  </picture>
+</a>
+
 ____
 or alternatively you can use the transparent theme that easily blends into all kinds of backgrounds
 
