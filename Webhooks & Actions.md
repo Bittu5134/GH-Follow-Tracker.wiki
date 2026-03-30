@@ -8,8 +8,10 @@ You can log into the [dashboard](https://follow.lazybittu.workers.dev/dashboard)
 
 Any and all webhooks are accepted. If your URL does not match one of the built-in providers listed below, the system will send a raw JSON payload.
 
-
 Dashboard url: https://follow.lazybittu.workers.dev/dashboard
+
+>[!IMPORTANT]
+>Auth & Privacy: Login uses GitHub OAuth. Tokens are stored in Cloudflare D1 strictly for follower tracking and can be removed anytime in Settings.
 
 ### Raw Webhook Payload
 This is the standard format sent to custom endpoints:
